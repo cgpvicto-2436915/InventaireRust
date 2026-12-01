@@ -25,7 +25,7 @@ fn sauvegarder_inventaire(inventaire: &[Article]) {
     }
 }
 
-//lecture d'un fichier json expliquer par l'IA
+//lecture d'un fichier json (expliquer par l'IA)
 fn charger_inventaire() -> Result<Vec<Article>, Box<dyn std::error::Error>> {
     match fs::read_to_string("inventaire.json") {
         Ok(contenu) => {
